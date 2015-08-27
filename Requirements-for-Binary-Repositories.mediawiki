@@ -1,0 +1,15 @@
+
+* Stable version: A version that has passed all tests and are ready for delivery.
+
+Type of releases:
+* Has passed all tests.
+* Has passed all automatic tests.
+* Has failed one of the phases.
+* Just built (yellow?)
+
+Get operations for an artifact:
+* name: This will provide the latest stable version.
+* name-version: Pick that specific version.
+* name-latest: Just the latest no matter whether it past or failed any of the tests.
+* name-latest-pass:? maybe?
+* (grab (best fit?) based on tags?)
