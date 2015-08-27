@@ -1,0 +1,15 @@
+Welcome to the continuous-delivery wiki!
+
+
+= Introduction =
+
+== Purpose ==
+
+Describe the concepts of Continuous delivery.
+
+And capture the requirement for each of the blocks.
+
+== Scope ==
+
+== Overview ==
+
