@@ -92,15 +92,10 @@ lxc-clone -o u_base -n u_tst
    48  virsh -c lxc:// start u_tst
    49  virsh -c lxc:// list
 
-# Deploymnet pipeline
+= Deploymnet pipeline =
 Loc617
 
 * Commit stage
-  * Compile
-  * Unit test
-  * Analysis
-  * Build installers
-  * Put binaries in repo
 * Automated acceptance testing
 * Automated capacity testing
 * Manual testing
@@ -109,62 +104,67 @@ Loc617
 
 == Commit stage ==
 
+* Compile
+* Unit test
+* Analysis
+* Build installers
+* Put binaries in repo
+
 === Compile ===
 
+==== Compile tools ====
 * C:
-  * gcc
-  * clang?
+** gcc
+** clang?
 * Unit test
-  * C/C++
-    * CxxUnit
-    * check
+** C/C++
+*** CxxUnit
+*** check
 * Analysis
-  * Security
-  * McCabe
-    * Sonar module: 
-  * Code Coverage
-    * Sonar module: 
-  * Code Copy
-    * Sonar module: 
-  * Lint
+** Security
+** McCabe
+** Sonar module: 
+*** Code Coverage
+*** Code Copy
+*** Lint
   
 = CI Roll-out =
 
 See: [http://www.youtube.com/watch?v=q5_VzA9k29E|Continuous Integration with Jenkins CI (Ladder)]
 
 * Install and configure Jenkins
-  * One time setup of master server.
-  * Flexibility for your development/operations environment.
+** One time setup of master server.
+** Flexibility for your development/operations environment.
 * Automated build
-  * Build your source on every commit.
-  * Early and often integration of source code.
-  * Scheduble for appropriate timing
+** Build your source on every commit.
+** Early and often integration of source code.
+** Scheduble for appropriate timing
 * Unit and integration test
-  * Testing accross multiple code modifications
-  * Early test failure information
-  * Reporting: Pass/Fail and Trends
-  * Tests are repeatable
-  * Early detection of bugs is worth a lot in the end.
+** Testing accross multiple code modifications
+** Early test failure information
+** Reporting: Pass/Fail and Trends
+** Tests are repeatable
+** Early detection of bugs is worth a lot in the end.
 * Reporting and metrics
-  * Clearly indicates progress
-  * Product quality and Non Functional requirements
-  * Improve visibility and decision making
-  * Help understand maintainability of code base
-  * Trends can indicate systemic issues in governance/process
+** Clearly indicates progress
+** Product quality and Non Functional requirements
+** Improve visibility and decision making
+** Help understand maintainability of code base
+** Trends can indicate systemic issues in governance/process
 * Distributed builds
-  * Fast, fast, Fast
-  * Robust, no single point of failure
-  * Multiple platforms and versions
+** Fast, fast, Fast
+** Robust, no single point of failure
+** Multiple platforms and versions
 * Functional testing
-  * Reporting: Consistent and timely PasS/Fail and Trends
-  * Test are repeatable
-  * Detect bugs and help to prevent their reintroduction
-  * regression testing
-  * Reduce risk in a way business users understand
+** Reporting: Consistent and timely PasS/Fail and Trends
+** Test are repeatable
+** Detect bugs and help to prevent their reintroduction
+** regression testing
+** Reduce risk in a way business users understand
 * Continuous deployment/delivery
-  * Reduce risk of releasing software
-  * Validate how good your business plan is, much more quickly.
-  * Get real feedback  on the progress of their projects.
+** Reduce risk of releasing software
+** Validate how good your business plan is, much more quickly.
+** Get real feedback  on the progress of their projects.
 
 
 == Install and configure Jenkins ==
