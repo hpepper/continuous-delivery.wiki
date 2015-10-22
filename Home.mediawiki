@@ -29,8 +29,8 @@ And capture the requirement for each of the blocks.
 
 How to let the CI handle the build machines:
 * Spinning up its own build machines (how to to it, how to limit the amount of machines?)
-  1. Clone build machine
-  1. Get the code on it?
+*# Clone build machine
+*# Get the code on it?
 * Using pre-existing build machines.
 
 What do I gain from 
