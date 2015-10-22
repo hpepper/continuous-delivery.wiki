@@ -30,7 +30,7 @@ And capture the requirement for each of the blocks.
 How to let the CI handle the build machines:
 * Spinning up its own build machines (how to to it, how to limit the amount of machines?)
   1. Clone build machine
-  2. Get the code on it?
+  1. Get the code on it?
 * Using pre-existing build machines.
 
 What do I gain from 
@@ -51,8 +51,7 @@ When getting a job:
 1. clone to a new build machine, based on the image required, name it after the current build.
   * Can I accidently have ghost machines running?
 1. Start it
-2. Get the IP address
-3. 
+1. Get the IP address
 
 
 * Aminator - cloning? AMI's
@@ -70,7 +69,7 @@ In order to allow Jenkins to start instance for e.g.
   * Perhaps using a key.
   * Possibly only listen on the localhost network.
 * Possibly using wt?
-* Operations needed:
+* Operations needed
   * Create
   * Start
   * Stop
@@ -78,7 +77,6 @@ In order to allow Jenkins to start instance for e.g.
   * Status
     * Running/stopped
     * IP address(s)
-    * 
   * What kind of Web interface is Amazon providing? Possibly use the same kind of methods?
   * Web API
     * rest
